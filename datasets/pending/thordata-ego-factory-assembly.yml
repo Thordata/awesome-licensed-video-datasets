@@ -1,0 +1,26 @@
+name: Thordata Ego Factory Assembly Video
+provider: Thordata
+category: robotics-and-embodied-ai
+homepage: https://huggingface.co/datasets/thordata/ego-factory-assembly-video-v1
+data_access_url: https://huggingface.co/datasets/thordata/ego-factory-assembly-video-v1
+license_name: Dataset card terms require review
+license_url: https://huggingface.co/datasets/thordata/ego-factory-assembly-video-v1
+access_type: public-preview
+download_requires_login: unknown
+purchase_required: unknown
+permissions:
+  download: conditional
+  research: conditional
+  training: pending
+  fine_tuning: pending
+  commercial: pending
+  frame_extraction: pending
+  redistribution: pending
+scale: Public preview video dataset for factory assembly and embodied AI workflows
+annotations: Dataset-card metadata and annotation details require review.
+privacy_review: Required before using or redistributing video, frames, or derived personal information.
+license_status: pending-confirmation
+last_verified: "2026-12-02"
+evidence:
+  - https://huggingface.co/datasets/thordata/ego-factory-assembly-video-v1
+  - https://huggingface.co/thordata/datasets
